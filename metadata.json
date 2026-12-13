@@ -1,0 +1,6 @@
+{
+  "name": "VoxDub",
+  "description": "AI voice dubbing and multilingual translator with audio transcription, studio voice synthesis, and cloud-synced projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
